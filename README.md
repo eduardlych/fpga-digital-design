@@ -1,12 +1,12 @@
 # FPGA design and verification
 
-[![Automated checks](https://github.com/DoubelKiller/fpga-digital-design/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/DoubelKiller/fpga-digital-design/actions/workflows/ci.yml) · [Engineering portfolio](https://github.com/DoubelKiller)
+[![Automated checks](https://github.com/eduardlych/fpga-digital-design/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/eduardlych/fpga-digital-design/actions/workflows/ci.yml) · [Engineering portfolio](https://github.com/eduardlych)
 
-**[Eduard Lych](https://github.com/DoubelKiller) · Technical University of Denmark · Basys 3**
+**[Eduard Lych](https://github.com/eduardlych) · Technical University of Denmark · Basys 3**
 
 A brake signal arrives partway through a turn. A customer holds the Buy button while taking the last can. In both designs, getting the next clock edge right matters as much as getting the final output right.
 
-[Rear lights and arithmetic](vhdl/CASE-STUDY.md) · [Vending machine](vending-machine/CASE-STUDY.md) · [Run the checks](#run-the-checks) · [Original Lab3-Digital repository](https://github.com/DoubelKiller/Lab3-Digital)
+[Rear lights and arithmetic](vhdl/CASE-STUDY.md) · [Vending machine](vending-machine/CASE-STUDY.md) · [Run the checks](#run-the-checks) · [Original Lab3-Digital repository](https://github.com/eduardlych/Lab3-Digital)
 
 ## A left turn under braking
 
@@ -45,5 +45,5 @@ make check
 
 ## Project history
 
-- **[Digital Electronics 1](vhdl/) · DTU 02138.** I worked with two teammates on the VHDL, board interfaces and tests. The [original repository](https://github.com/DoubelKiller/Lab3-Digital) preserves my earlier [controller](https://github.com/DoubelKiller/Lab3-Digital/commit/46aa863a202254400a4f8226de8ec595d135487d) and [board wrapper](https://github.com/DoubelKiller/Lab3-Digital/commit/d5dae97c38be86c4ccae19b25f2fb62caf91b783) commits. The lab folders follow the 2025 reports.
-- **[Digital Electronics 2](vending-machine/) · DTU 02139.** I was part of the four-person team. The [authorship notes](vending-machine/README.md#source-and-authorship) identify the original designers and distinguish the 2024 team listings from the portfolio tests, demo and display revision. The [earlier publication](https://github.com/DoubelKiller/DoubelKiller/tree/b7ab5c37e064162a05cf3bcc3a42bfd51f29cc54/projects/FPGA%20Vending%20Machine) records the source snapshot.
+- **[Digital Electronics 1](vhdl/) · DTU 02138.** I worked with two teammates on the VHDL, board interfaces and tests. The [original repository](https://github.com/eduardlych/Lab3-Digital) preserves my earlier [controller](https://github.com/eduardlych/Lab3-Digital/commit/46aa863a202254400a4f8226de8ec595d135487d) and [board wrapper](https://github.com/eduardlych/Lab3-Digital/commit/d5dae97c38be86c4ccae19b25f2fb62caf91b783) commits. The lab folders follow the 2025 reports.
+- **[Digital Electronics 2](vending-machine/) · DTU 02139.** I was part of the four-person team. The [authorship notes](vending-machine/README.md#source-and-authorship) identify the original designers and distinguish the 2024 team listings from the portfolio tests, demo and display revision. The [earlier publication](https://github.com/eduardlych/eduardlych/tree/b7ab5c37e064162a05cf3bcc3a42bfd51f29cc54/projects/FPGA%20Vending%20Machine) records the source snapshot.

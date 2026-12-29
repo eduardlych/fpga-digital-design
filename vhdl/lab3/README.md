@@ -91,6 +91,6 @@ The transcriptions preserve the logic and stimulus of the group report *Labøvel
 
 For Vivado, select only the XDC file for the chosen top entity. The manual-clock design uses `Blink_FSM`. The two-bank design uses `lab3top`.
 
-My earlier GitHub commits [Tunderbird](https://github.com/DoubelKiller/Lab3-Digital/commit/46aa863a202254400a4f8226de8ec595d135487d) and [Lab3top](https://github.com/DoubelKiller/Lab3-Digital/commit/d5dae97c38be86c4ccae19b25f2fb62caf91b783) date from November 2023. The older controller has the same output and next-state equations. The wrapper orders its external inputs differently, so this version follows Listing 4 and uses named port mappings.
+My earlier GitHub commits [Tunderbird](https://github.com/eduardlych/Lab3-Digital/commit/46aa863a202254400a4f8226de8ec595d135487d) and [Lab3top](https://github.com/eduardlych/Lab3-Digital/commit/d5dae97c38be86c4ccae19b25f2fb62caf91b783) date from November 2023. The older controller has the same output and next-state equations. The wrapper orders its external inputs differently, so this version follows Listing 4 and uses named port mappings.
 
 [Back to all designs](../)

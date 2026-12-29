@@ -1,6 +1,6 @@
 # Digital Electronics 2 · FPGA vending machine
 
-**[Eduard Lych](https://github.com/DoubelKiller) · Technical University of Denmark · DTU 02139 · Group 12 · May 2024**
+**[Eduard Lych](https://github.com/eduardlych) · Technical University of Denmark · DTU 02139 · Group 12 · May 2024**
 
 Our four-person team built a soft-drink vending machine on a Basys 3 FPGA. The board used pushbuttons for 2 and 5 kr coins, five switches for price, four seven-segment digits for money and 14 LEDs for stock. Two more LEDs signalled a sale or a rejected purchase.
 

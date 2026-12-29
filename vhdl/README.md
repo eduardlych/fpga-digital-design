@@ -1,6 +1,6 @@
 # Digital Electronics 1 · FPGA projects
 
-**[Eduard Lych](https://github.com/DoubelKiller) · Technical University of Denmark · DTU 02138 · VHDL · Basys 3**
+**[Eduard Lych](https://github.com/eduardlych) · Technical University of Denmark · DTU 02138 · VHDL · Basys 3**
 
 Our team designed a six-lamp rear light controller and built arithmetic circuits on a Basys 3 FPGA. The projects below connect the Boolean equations to the VHDL, board pins and tests. The four problem sets explain the design decisions behind the labs.
 

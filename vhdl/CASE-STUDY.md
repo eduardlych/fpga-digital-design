@@ -1,6 +1,6 @@
 # Digital Electronics 1
 
-**[Eduard Lych](https://github.com/DoubelKiller) · Technical University of Denmark · DTU 02138 · Autumn 2025**
+**[Eduard Lych](https://github.com/eduardlych) · Technical University of Denmark · DTU 02138 · Autumn 2025**
 
 A driver turns left, brakes and then switches on the hazard lights. Which of the six lamps should light up at each step? Our team built a VHDL controller for this sequence on a Basys 3 FPGA. We also built a four-bit adder and a number classifier, then explored the timing and area costs of different logic designs.
 
@@ -67,6 +67,6 @@ The first product term matched 1, 3, 5 and 7. Adding a condition on bit 1 narrow
 
 ## Authorship and verification
 
-Our reports credit the three-person team. Lab 3, Table 1, explicitly records shared work on all seven activities. My earlier GitHub commits for the [controller](https://github.com/DoubelKiller/Lab3-Digital/commit/46aa863a202254400a4f8226de8ec595d135487d) and [top level](https://github.com/DoubelKiller/Lab3-Digital/commit/d5dae97c38be86c4ccae19b25f2fb62caf91b783) date to 2023. The source folders follow the 2025 reports and preserve the group implementation.
+Our reports credit the three-person team. Lab 3, Table 1, explicitly records shared work on all seven activities. My earlier GitHub commits for the [controller](https://github.com/eduardlych/Lab3-Digital/commit/46aa863a202254400a4f8226de8ec595d135487d) and [top level](https://github.com/eduardlych/Lab3-Digital/commit/d5dae97c38be86c4ccae19b25f2fb62caf91b783) date to 2023. The source folders follow the 2025 reports and preserve the group implementation.
 
 The new checks, corrected classifier, one-bit pin adapter and additional state reduction belong to this portfolio review. GHDL analysed the VHDL and synthesised the logic. Icarus Verilog simulated the exported cores with an [independent testbench](checks/netlist_tb.sv). Timing figures are calculations from the designs. The original photos document the board tests performed during the course.
